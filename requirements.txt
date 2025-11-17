@@ -1,0 +1,12 @@
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+httpx==0.25.0
+beautifulsoup4==4.12.2
+lxml==4.9.3
+transformers==4.35.0
+torch>=2.2.0
+sentence-transformers==2.2.2
+weaviate-client==3.25.3
+python-multipart==0.0.6
+pydantic==2.5.0
+
